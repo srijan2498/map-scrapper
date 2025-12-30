@@ -20,7 +20,8 @@ function App() {
         setMessage('Scraping in progress... This may take a while.');
 
         try {
-            const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+            // const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+            const apiUrl = import.meta.env.VITE_API_URL || 'https://map-scrapper-gold.vercel.app';
             const response = await fetch(`${apiUrl}/api/scrape`, {
                 method: 'POST',
                 headers: {
